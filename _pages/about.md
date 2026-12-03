@@ -16,11 +16,11 @@ redirect_from:
   </div>
 
   <p class="hero-lead">
-    I am a 2nd Year <a href="https://ml.gatech.edu/phd">Machine Learning PhD student</a> in the <a href="https://cse.gatech.edu/">School of Computational Science and Engineering</a> at <a href="https://www.gatech.edu/">Georgia Institute of Technology</a>, advised by <a href="https://faculty.cc.gatech.edu/~badityap/">Prof. B. Aditya Prakash</a> at <a href="https://adityalab.cc.gatech.edu/index.html">AdityaLab</a>. My research advances the scalability, test-time reasoning, and efficiency of time series foundation models and multimodal AI systems.
+    I am a 2nd Year <a href="https://ml.gatech.edu/phd">Machine Learning PhD student</a> in the <a href="https://cse.gatech.edu/">School of Computational Science and Engineering</a> at <a href="https://www.gatech.edu/">Georgia Institute of Technology</a>, advised by <a href="https://faculty.cc.gatech.edu/~badityap/">Prof. B. Aditya Prakash</a> at <a href="https://adityalab.cc.gatech.edu/index.html">AdityaLab</a>. My research centers on <strong>time series foundation models</strong>, investigating scalability and computational efficiency across architecture design and compression (e.g., adaptive patching, dynamic segmentation, mixture-of-experts, and edge-ready deployment) as well as test-time compute, causal verification, and test-time adaptation. I also work on temporal reasoning, rigorous evaluation, and time-series&ndash;text attribution to trace how textual and temporal signals drive multimodal forecasting and reasoning.
   </p>
 
   <p>
-    Over the <strong>Summer of 2026</strong>, I interned at <a href="https://www.synthefy.com/">Synthefy</a>, where I worked on <strong>test-time compute for time series foundation models</strong>. At Georgia Tech, I focus on building truly multivariate time series foundation models, mixture-of-experts forecasting architectures, holistic multivariate evaluation benchmarks, and joint time-series–text modeling for context-aware decision making.
+    Over the <strong>Summer of 2026</strong>, I interned at <a href="https://www.synthefy.com/">Synthefy</a>, where I worked on <strong>test-time compute for time series foundation models</strong>, developing Backtest-Gated Augmentation Averaging (BGAA) to improve frozen foundation model forecasting via rolling-origin backtests in our preprint <a href="https://arxiv.org/abs/2611.25171"><em>A Verifier from the Past</em></a>.
   </p>
 
   <div class="hero-actions">
@@ -68,22 +68,22 @@ redirect_from:
 
 <section class="home-section">
   <h2 class="section-heading">Research Interests</h2>
-  <p class="section-sub">My goal is to build pragmatic, compute-efficient multimodal foundation models for high-impact domain applications, with a particular focus on healthcare.</p>
+  <p class="section-sub">My work focuses on making time series and multimodal foundation models scalable, efficient, adaptable at test time, and interpretable across training, inference, and evaluation.</p>
   <div class="card-grid card-grid--3">
     <div class="info-card">
-      <div class="info-card__icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
-      <h3>Scalable Multimodal &amp; TS Architectures</h3>
-      <p>Designing computationally efficient and scalable architectures for multivariate time series and multimodal foundation models, including mixture-of-experts forecasting and joint time-series&ndash;text modeling.</p>
+      <div class="info-card__icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+      <h3>Scaling, Compression &amp; Test-Time Adaptation</h3>
+      <p>Designing scalable architectures and edge-ready compression techniques, alongside test-time compute scaling, causal verification, and test-time adaptation under distribution shift.</p>
     </div>
     <div class="info-card">
-      <div class="info-card__icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
-      <h3>Test-Time Compute &amp; Efficiency</h3>
-      <p>Scaling test-time compute for time series foundation models and designing extreme depth-pruning and inference acceleration methods.</p>
+      <div class="info-card__icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+      <h3>Time-Series &amp; Text Attribution</h3>
+      <p>Developing cross-modal alignment and attribution techniques for multimodal forecasting and time series reasoning models, tracing predictions back to the specific textual and temporal cues that drive them.</p>
     </div>
     <div class="info-card">
       <div class="info-card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
-      <h3>Reasoning &amp; Evaluation</h3>
-      <p>Creating scalable, diagnostic benchmarks to systematically audit reasoning capabilities, data quality, and systemic failure modes in foundation models.</p>
+      <h3>Temporal Reasoning &amp; Evaluation</h3>
+      <p>Building diagnostic benchmarks and agentic evaluation frameworks to systematically audit temporal reasoning, causal consistency, and systemic failure modes in time series foundation models.</p>
     </div>
   </div>
 </section>
@@ -172,7 +172,7 @@ redirect_from:
         </div>
         <span class="timeline-date">Aug 2025 &ndash; Present</span>
       </div>
-      <p>Currently in my 2nd year. Researching truly multivariate time series foundation models, mixture-of-experts forecasting, and holistic multivariate benchmarks.</p>
+      <p>Currently in my 2nd year. Researching training- and test-time scaling, test-time adaptation, model compression for efficient and edge deployment, time-series&ndash;text attribution, and reasoning evaluation for time series foundation models.</p>
     </div>
 
     <div class="timeline-item">

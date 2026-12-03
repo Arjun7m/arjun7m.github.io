@@ -77,7 +77,7 @@ redirect_from:
         </div>
         <span class="timeline-date">Aug 2025 &ndash; Present</span>
       </div>
-      <p>Working on truly multivariate time series foundation models, mixture-of-experts forecasting models, and comprehensive multivariate benchmarks.</p>
+      <p>Working on training- and test-time scaling, test-time adaptation, model compression for efficient and edge deployment, time-series&ndash;text attribution, and reasoning evaluation for time series foundation models.</p>
     </div>
 
     <div class="timeline-item">
